@@ -1,0 +1,463 @@
+{
+  "general": {
+    "mainpage": "首页",
+    "base": "https://wiki.biligame.com/sr/%E9%A6%96%E9%A1%B5",
+    "sitename": "崩坏：星穹铁道WIKI_BWIKI_哔哩哔哩",
+    "mainpageisdomainroot": false,
+    "logo": "https://wiki.biligame.com/resources/assets/wiki.png",
+    "generator": "MediaWiki 1.37.0",
+    "phpversion": "7.3.21-1+0~20200807.66+debian9~1.gbp18a1c2",
+    "phpsapi": "fpm-fcgi",
+    "dbtype": "mysql",
+    "dbversion": "5.7.18-txsql-log",
+    "imagewhitelistenabled": false,
+    "langconversion": true,
+    "linkconversion": true,
+    "titleconversion": true,
+    "linkprefixcharset": "",
+    "linkprefix": "",
+    "linktrail": "/^()(.*)$/sD",
+    "legaltitlechars": " %!\"$&'()*,\\-.\\/0-9:;=?@A-Z\\\\^_`a-z~\\x80-\\xFF+",
+    "invalidusernamechars": "@:",
+    "allunicodefixes": false,
+    "fixarabicunicode": true,
+    "fixmalayalamunicode": true,
+    "case": "first-letter",
+    "lang": "zh-cn",
+    "fallback": [
+      {
+        "code": "zh-hans"
+      },
+      {
+        "code": "en"
+      }
+    ],
+    "rtl": false,
+    "fallback8bitEncoding": "windows-936",
+    "readonly": false,
+    "writeapi": true,
+    "maxarticlesize": 2097152,
+    "timezone": "Asia/Shanghai",
+    "timeoffset": 480,
+    "articlepath": "/sr/$1",
+    "scriptpath": "/sr",
+    "script": "/sr/index.php",
+    "variantarticlepath": false,
+    "server": "https://wiki.biligame.com",
+    "servername": "wiki.biligame.com",
+    "wikiid": "gamecenter_wiki_sr-pre_",
+    "time": "2026-08-27T09:11:49Z",
+    "misermode": false,
+    "uploadsenabled": true,
+    "maxuploadsize": 8388608,
+    "minuploadchunksize": 1024,
+    "galleryoptions": {
+      "imagesPerRow": 0,
+      "imageWidth": 120,
+      "imageHeight": 120,
+      "captionLength": true,
+      "showBytes": true,
+      "showDimensions": true,
+      "mode": "traditional"
+    },
+    "thumblimits": {
+      "0": 120,
+      "1": 150,
+      "2": 180,
+      "3": 200,
+      "4": 250,
+      "5": 300
+    },
+    "imagelimits": {
+      "0": {
+        "width": 320,
+        "height": 240
+      },
+      "1": {
+        "width": 640,
+        "height": 480
+      },
+      "2": {
+        "width": 800,
+        "height": 600
+      },
+      "3": {
+        "width": 1024,
+        "height": 768
+      },
+      "4": {
+        "width": 1280,
+        "height": 1024
+      },
+      "5": {
+        "width": 2560,
+        "height": 2048
+      }
+    },
+    "favicon": "//static.hdslb.com/images/favicon.ico",
+    "centralidlookupprovider": "local",
+    "allcentralidlookupproviders": [
+      "local"
+    ],
+    "interwikimagic": true,
+    "magiclinks": {
+      "ISBN": false,
+      "PMID": false,
+      "RFC": false
+    },
+    "categorycollation": "pinyin",
+    "mobileserver": "https://wiki.biligame.com",
+    "citeresponsivereferences": true
+  },
+  "statistics": {
+    "pages": 39387,
+    "articles": 7011,
+    "edits": 98362,
+    "images": 29289,
+    "users": 2948391,
+    "activeusers": 26,
+    "admins": 26,
+    "jobs": 0
+  },
+  "namespaces": {
+    "-2": {
+      "id": -2,
+      "case": "first-letter",
+      "name": "媒体文件",
+      "subpages": false,
+      "canonical": "Media",
+      "content": false,
+      "nonincludable": false
+    },
+    "-1": {
+      "id": -1,
+      "case": "first-letter",
+      "name": "特殊",
+      "subpages": false,
+      "canonical": "Special",
+      "content": false,
+      "nonincludable": false
+    },
+    "0": {
+      "id": 0,
+      "case": "first-letter",
+      "name": "",
+      "subpages": true,
+      "content": true,
+      "nonincludable": false
+    },
+    "1": {
+      "id": 1,
+      "case": "first-letter",
+      "name": "讨论",
+      "subpages": true,
+      "canonical": "Talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "2": {
+      "id": 2,
+      "case": "first-letter",
+      "name": "用户",
+      "subpages": true,
+      "canonical": "User",
+      "content": false,
+      "nonincludable": false
+    },
+    "3": {
+      "id": 3,
+      "case": "first-letter",
+      "name": "用户讨论",
+      "subpages": true,
+      "canonical": "User talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "4": {
+      "id": 4,
+      "case": "first-letter",
+      "name": "崩坏：星穹铁道",
+      "subpages": true,
+      "canonical": "Project",
+      "content": false,
+      "nonincludable": false
+    },
+    "5": {
+      "id": 5,
+      "case": "first-letter",
+      "name": "崩坏：星穹铁道讨论",
+      "subpages": true,
+      "canonical": "Project talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "6": {
+      "id": 6,
+      "case": "first-letter",
+      "name": "文件",
+      "subpages": false,
+      "canonical": "File",
+      "content": false,
+      "nonincludable": false
+    },
+    "7": {
+      "id": 7,
+      "case": "first-letter",
+      "name": "文件讨论",
+      "subpages": true,
+      "canonical": "File talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "8": {
+      "id": 8,
+      "case": "first-letter",
+      "name": "MediaWiki",
+      "subpages": true,
+      "canonical": "MediaWiki",
+      "content": false,
+      "nonincludable": false,
+      "namespaceprotection": "editinterface"
+    },
+    "9": {
+      "id": 9,
+      "case": "first-letter",
+      "name": "MediaWiki讨论",
+      "subpages": true,
+      "canonical": "MediaWiki talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "10": {
+      "id": 10,
+      "case": "first-letter",
+      "name": "模板",
+      "subpages": true,
+      "canonical": "Template",
+      "content": false,
+      "nonincludable": false
+    },
+    "11": {
+      "id": 11,
+      "case": "first-letter",
+      "name": "模板讨论",
+      "subpages": true,
+      "canonical": "Template talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "12": {
+      "id": 12,
+      "case": "first-letter",
+      "name": "帮助",
+      "subpages": true,
+      "canonical": "Help",
+      "content": false,
+      "nonincludable": false
+    },
+    "13": {
+      "id": 13,
+      "case": "first-letter",
+      "name": "帮助讨论",
+      "subpages": true,
+      "canonical": "Help talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "14": {
+      "id": 14,
+      "case": "first-letter",
+      "name": "分类",
+      "subpages": false,
+      "canonical": "Category",
+      "content": false,
+      "nonincludable": false
+    },
+    "15": {
+      "id": 15,
+      "case": "first-letter",
+      "name": "分类讨论",
+      "subpages": true,
+      "canonical": "Category talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "102": {
+      "id": 102,
+      "case": "first-letter",
+      "name": "属性",
+      "subpages": false,
+      "canonical": "属性",
+      "content": false,
+      "nonincludable": false
+    },
+    "103": {
+      "id": 103,
+      "case": "first-letter",
+      "name": "属性讨论",
+      "subpages": false,
+      "canonical": "属性讨论",
+      "content": false,
+      "nonincludable": false
+    },
+    "106": {
+      "id": 106,
+      "case": "first-letter",
+      "name": "表单",
+      "subpages": false,
+      "canonical": "Form",
+      "content": false,
+      "nonincludable": false
+    },
+    "107": {
+      "id": 107,
+      "case": "first-letter",
+      "name": "表单讨论",
+      "subpages": false,
+      "canonical": "Form talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "108": {
+      "id": 108,
+      "case": "first-letter",
+      "name": "概念",
+      "subpages": false,
+      "canonical": "概念",
+      "content": false,
+      "nonincludable": false
+    },
+    "109": {
+      "id": 109,
+      "case": "first-letter",
+      "name": "概念讨论",
+      "subpages": false,
+      "canonical": "概念讨论",
+      "content": false,
+      "nonincludable": false
+    },
+    "112": {
+      "id": 112,
+      "case": "first-letter",
+      "name": "smw/schema",
+      "subpages": false,
+      "canonical": "smw/schema",
+      "content": false,
+      "nonincludable": false,
+      "defaultcontentmodel": "smw/schema"
+    },
+    "113": {
+      "id": 113,
+      "case": "first-letter",
+      "name": "smw/schema talk",
+      "subpages": false,
+      "canonical": "smw/schema talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "114": {
+      "id": 114,
+      "case": "first-letter",
+      "name": "Rule",
+      "subpages": false,
+      "canonical": "Rule",
+      "content": false,
+      "nonincludable": false
+    },
+    "115": {
+      "id": 115,
+      "case": "first-letter",
+      "name": "Rule talk",
+      "subpages": false,
+      "canonical": "Rule talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "274": {
+      "id": 274,
+      "case": "first-letter",
+      "name": "Widget",
+      "subpages": false,
+      "canonical": "Widget",
+      "content": false,
+      "nonincludable": false,
+      "namespaceprotection": "editwidgets"
+    },
+    "275": {
+      "id": 275,
+      "case": "first-letter",
+      "name": "Widget talk",
+      "subpages": true,
+      "canonical": "Widget talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "828": {
+      "id": 828,
+      "case": "first-letter",
+      "name": "模块",
+      "subpages": true,
+      "canonical": "Module",
+      "content": false,
+      "nonincludable": false
+    },
+    "829": {
+      "id": 829,
+      "case": "first-letter",
+      "name": "模块讨论",
+      "subpages": true,
+      "canonical": "Module talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "2300": {
+      "id": 2300,
+      "case": "first-letter",
+      "name": "Gadget",
+      "subpages": false,
+      "canonical": "Gadget",
+      "content": false,
+      "nonincludable": false,
+      "namespaceprotection": "gadgets-edit"
+    },
+    "2301": {
+      "id": 2301,
+      "case": "first-letter",
+      "name": "Gadget talk",
+      "subpages": false,
+      "canonical": "Gadget talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "2302": {
+      "id": 2302,
+      "case": "case-sensitive",
+      "name": "Gadget definition",
+      "subpages": false,
+      "canonical": "Gadget definition",
+      "content": false,
+      "nonincludable": false,
+      "namespaceprotection": "gadgets-definition-edit",
+      "defaultcontentmodel": "GadgetDefinition"
+    },
+    "2303": {
+      "id": 2303,
+      "case": "case-sensitive",
+      "name": "Gadget definition talk",
+      "subpages": false,
+      "canonical": "Gadget definition talk",
+      "content": false,
+      "nonincludable": false
+    },
+    "2600": {
+      "id": 2600,
+      "case": "first-letter",
+      "name": "Topic",
+      "subpages": false,
+      "canonical": "Topic",
+      "content": false,
+      "nonincludable": false,
+      "defaultcontentmodel": "flow-board"
+    }
+  }
+}
